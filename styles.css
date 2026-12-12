@@ -10,20 +10,20 @@
     --malachite-light: #004D40;   /* 9.33:1 on cream - AAA */
     --cobalt-light: #0047AB;      /* 8.01:1 on cream - AAA */
     --tanzanite-light: #4B0082;   /* 12.29:1 on cream - AAA */
-    --terracotta-light: #8B4513;  /* 6.74:1 on cream - AA only, not AAA */
+    --terracotta-light: #A0522D;  /* Mzizi registry terracotta (light) */
     --sodalite-light: #283593;    /* 9.86:1 on cream - AAA */
     --copper-light: #BF5A36;      /* 4.21:1 on cream - large text / UI only */
 
     /* ========================================
        Seven African Minerals - Dark Mode
-       Ratios measured against --bg-dark (#0A0A0A). This is the
+       Ratios measured against --bg-dark (#0E0D0C). This is the
        theme that actually renders. AAA is 7:1; AA normal text 4.5:1.
        ======================================== */
     --gold-dark: #FFD740;         /* 14.19:1 on charcoal - AAA - Nyuchi Platform */
     --malachite-dark: #64FFDA;    /* 15.89:1 on charcoal - AAA - Growth, success */
     --cobalt-dark: #00B0FF;       /*  8.16:1 on charcoal - AAA - Links, education */
     --tanzanite-dark: #B388FF;    /*  7.43:1 on charcoal - AAA - Premium, social */
-    --terracotta-dark: #D4A574;   /*  8.89:1 on charcoal - AAA - Community, Ubuntu */
+    --terracotta-dark: #E1B07E;   /* Mzizi registry terracotta (dark) - Community, Ubuntu */
     --sodalite-dark: #3D5AFE;     /*  3.86:1 on charcoal - NOT text-safe; borders,
                                      fills and large shapes only - AI/Shamwari */
     --copper-dark: #FF8A65;       /*  8.56:1 on charcoal - AAA - Bundu, the commons */
@@ -58,7 +58,7 @@
        Surfaces
        ======================================== */
     /* Dark Mode Surfaces (charcoal base) */
-    --bg-dark: #0A0A0A;           /* Near black - charcoal base */
+    --bg-dark: #0E0D0C;           /* Near black - charcoal base */
     --bg-card: #141414;           /* Surface - cards */
     --bg-elevated: #1E1E1E;       /* Surface bright - elevated */
 
